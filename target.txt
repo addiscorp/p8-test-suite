@@ -12,6 +12,7 @@ Zend/tests/ArrayAccess/bug71731.phpt
 Zend/tests/ArrayAccess/bug78356.phpt
 Zend/tests/ErrorException_construct.phpt
 Zend/tests/ErrorException_getSeverity.phpt
+Zend/tests/GHSA-8mjj-2r7p-4hg2.phpt
 Zend/tests/GHSA-wm6j-2649-pv75.phpt
 Zend/tests/__debugInfo_reference.phpt
 Zend/tests/abstract-static.phpt
@@ -56,6 +57,9 @@ Zend/tests/anon/014.phpt
 Zend/tests/anon/015.phpt
 Zend/tests/anon/016.phpt
 Zend/tests/anon/anon_class_name.phpt
+Zend/tests/anon/anon_class_name_in_abstract_info.phpt
+Zend/tests/anon/anon_class_name_in_errors.phpt
+Zend/tests/anon/anon_class_name_in_inheritance_error.phpt
 Zend/tests/anon/bug77652.phpt
 Zend/tests/anon/gh13097_a.phpt
 Zend/tests/anon/gh13097_b.phpt
@@ -65,6 +69,7 @@ Zend/tests/arg_unpack/basic.phpt
 Zend/tests/arg_unpack/by_ref.phpt
 Zend/tests/arg_unpack/by_ref_separation.phpt
 Zend/tests/arg_unpack/dynamic.phpt
+Zend/tests/arg_unpack/gh25313.phpt
 Zend/tests/arg_unpack/internal.phpt
 Zend/tests/arg_unpack/invalid_type.phpt
 Zend/tests/arg_unpack/many_args.phpt
@@ -89,6 +94,8 @@ Zend/tests/array_hash_zero.phpt
 Zend/tests/array_literal_next_element_error.phpt
 Zend/tests/array_map_foreach_optimization_class_name.phpt
 Zend/tests/array_map_foreach_optimization_const_non_array.phpt
+Zend/tests/array_map_foreach_optimization_function_name.phpt
+Zend/tests/array_map_foreach_optimization_gh25379.phpt
 Zend/tests/array_merge_recursive_next_key_overflow.phpt
 Zend/tests/array_multisort_exception.phpt
 Zend/tests/array_self_add_globals.phpt
@@ -118,6 +125,7 @@ Zend/tests/arrow_functions/006.phpt
 Zend/tests/arrow_functions/007.phpt
 Zend/tests/arrow_functions/008.phpt
 Zend/tests/arrow_functions/gh7900.phpt
+Zend/tests/assert/ast_export_dynamic_class_const.phpt
 Zend/tests/assert/bug70241.phpt
 Zend/tests/assert/bug70293.phpt
 Zend/tests/assert/bug70528.phpt
@@ -145,6 +153,9 @@ Zend/tests/assert/expect_019.phpt
 Zend/tests/assert/expect_020.phpt
 Zend/tests/assert/expect_empty_stmt_bug.phpt
 Zend/tests/assert/expect_final_abstract_modifiers.phpt
+Zend/tests/assert/expect_float_precision.phpt
+Zend/tests/assert/expect_interface_extends.phpt
+Zend/tests/assert/expect_qualified_name_lists.phpt
 Zend/tests/assert/expect_readonly_anon_class.phpt
 Zend/tests/assert/gh11580.phpt
 Zend/tests/assert/gh16293_001.phpt
@@ -209,6 +220,7 @@ Zend/tests/asymmetric_visibility/reference.phpt
 Zend/tests/asymmetric_visibility/reference_2.phpt
 Zend/tests/asymmetric_visibility/scope_rebinding.phpt
 Zend/tests/asymmetric_visibility/static_props.phpt
+Zend/tests/asymmetric_visibility/trait_readonly_public_set.phpt
 Zend/tests/asymmetric_visibility/unset.phpt
 Zend/tests/asymmetric_visibility/unshared_rw_cache_slot.phpt
 Zend/tests/asymmetric_visibility/variation.phpt
@@ -958,6 +970,7 @@ Zend/tests/clone/clone_with_011.phpt
 Zend/tests/clone/clone_with_012.phpt
 Zend/tests/clone/clone_with_013.phpt
 Zend/tests/clone/clone_with_014.phpt
+Zend/tests/clone/gh25788.phpt
 Zend/tests/closures/bug50146.phpt
 Zend/tests/closures/bug52060.phpt
 Zend/tests/closures/bug52193.phpt
@@ -2149,6 +2162,7 @@ Zend/tests/gc/gc_050.phpt
 Zend/tests/gc_051.phpt
 Zend/tests/gc_052.phpt
 Zend/tests/gc_053.phpt
+Zend/tests/gc_054.phpt
 Zend/tests/generators/aborted_yield_during_nested_fcalls.phpt
 Zend/tests/generators/aborted_yield_during_new.phpt
 Zend/tests/generators/aborted_yield_during_switch.phpt
@@ -2499,6 +2513,8 @@ Zend/tests/gh24050.phpt
 Zend/tests/gh24050_2.phpt
 Zend/tests/gh24989.phpt
 Zend/tests/gh24989_uncaught.phpt
+Zend/tests/gh25299.phpt
+Zend/tests/gh25299_ref.phpt
 Zend/tests/gh418106144.phpt
 Zend/tests/gh7958.phpt
 Zend/tests/gh8548.phpt
@@ -3349,6 +3365,7 @@ Zend/tests/match/match_of_phi_optimization.phpt
 Zend/tests/match/match_scdf_cleanup.phpt
 Zend/tests/match/unmatched_enum.phpt
 Zend/tests/memory_get_peak_usage.phpt
+Zend/tests/memory_limit_gc_cached_chunks.phpt
 Zend/tests/memory_reset_peak_usage.phpt
 Zend/tests/method_argument_binding.phpt
 Zend/tests/method_exists.phpt
@@ -3700,6 +3717,7 @@ Zend/tests/offsets/null_offset_unset_via_error_handler.phpt
 Zend/tests/offsets/object_container_offset_behaviour.phpt
 Zend/tests/offsets/reference_containers_appended.phpt
 Zend/tests/offsets/string_container_offset_behaviour.phpt
+Zend/tests/offsets/string_offset_read_warning_frees_string.phpt
 Zend/tests/oom_SplFixedArray___unserialize.phpt
 Zend/tests/oom_SplFixedArray___wakeup.phpt
 Zend/tests/oom_SplFixedArray_copy_ctor.phpt
@@ -3799,12 +3817,18 @@ Zend/tests/parameter_default_values/internal_declaration_error_int.phpt
 Zend/tests/parameter_default_values/internal_declaration_error_null.phpt
 Zend/tests/parameter_default_values/userland_declaration_error_class_const.phpt
 Zend/tests/parameter_default_values/userland_declaration_error_const.phpt
+Zend/tests/partial_application/arrow_function_implicit_bind.phpt
 Zend/tests/partial_application/assert.phpt
 Zend/tests/partial_application/attributes_001.phpt
 Zend/tests/partial_application/attributes_002.phpt
 Zend/tests/partial_application/attributes_003.phpt
 Zend/tests/partial_application/attributes_004.phpt
 Zend/tests/partial_application/bound_arg_strict_types.phpt
+Zend/tests/partial_application/cache_freed_declaring_site_001.phpt
+Zend/tests/partial_application/cache_freed_declaring_site_002.phpt
+Zend/tests/partial_application/cache_freed_declaring_site_003.phpt
+Zend/tests/partial_application/cache_freed_declaring_site_004.phpt
+Zend/tests/partial_application/cache_freed_declaring_site_005.phpt
 Zend/tests/partial_application/clone.phpt
 Zend/tests/partial_application/closure_rt_cache_lifetime.phpt
 Zend/tests/partial_application/compile_errors_001.phpt
@@ -3831,6 +3855,9 @@ Zend/tests/partial_application/constexpr_012.phpt
 Zend/tests/partial_application/constexpr_014.phpt
 Zend/tests/partial_application/constexpr_015.phpt
 Zend/tests/partial_application/constexpr_016.phpt
+Zend/tests/partial_application/constexpr_017.phpt
+Zend/tests/partial_application/constexpr_018.phpt
+Zend/tests/partial_application/constexpr_019.phpt
 Zend/tests/partial_application/construct_throw_arg_leak.phpt
 Zend/tests/partial_application/default_arg_scope.phpt
 Zend/tests/partial_application/default_const_expr.phpt
@@ -3863,8 +3890,10 @@ Zend/tests/partial_application/magic_004.phpt
 Zend/tests/partial_application/magic_005.phpt
 Zend/tests/partial_application/magic_006.phpt
 Zend/tests/partial_application/magic_scope.phpt
+Zend/tests/partial_application/method_named_assert.phpt
 Zend/tests/partial_application/named_placeholders.phpt
 Zend/tests/partial_application/never_cache_001.phpt
+Zend/tests/partial_application/never_return.phpt
 Zend/tests/partial_application/non_dynamic_call_funcs.phpt
 Zend/tests/partial_application/optional_placeholder.phpt
 Zend/tests/partial_application/oss_fuzz_540904105.phpt
@@ -4017,6 +4046,8 @@ Zend/tests/property_hooks/abstract_prop_plain.phpt
 Zend/tests/property_hooks/abstract_prop_without_hooks.phpt
 Zend/tests/property_hooks/array_access.phpt
 Zend/tests/property_hooks/ast_printing.phpt
+Zend/tests/property_hooks/ast_printing_by_ref.phpt
+Zend/tests/property_hooks/ast_printing_params_attributes.phpt
 Zend/tests/property_hooks/attributes.phpt
 Zend/tests/property_hooks/backed_implicit_get.phpt
 Zend/tests/property_hooks/backed_implicit_set.phpt
@@ -4105,6 +4136,8 @@ Zend/tests/property_hooks/gh19548.phpt
 Zend/tests/property_hooks/gh19548_002.phpt
 Zend/tests/property_hooks/gh20270.phpt
 Zend/tests/property_hooks/gh20479.phpt
+Zend/tests/property_hooks/gh25265.phpt
+Zend/tests/property_hooks/gh25314.phpt
 Zend/tests/property_hooks/hooked_with_magic_method.phpt
 Zend/tests/property_hooks/indirect_modification.phpt
 Zend/tests/property_hooks/inheritance.phpt
@@ -5744,6 +5777,7 @@ ext/curl/tests/curl_read_trampoline.phpt
 ext/curl/tests/curl_readfunc_abort.phpt
 ext/curl/tests/curl_readfunction_throws_abort.phpt
 ext/curl/tests/curl_reset.phpt
+ext/curl/tests/curl_reset_private.phpt
 ext/curl/tests/curl_seekfunction.phpt
 ext/curl/tests/curl_seekfunction_error.phpt
 ext/curl/tests/curl_setopt_CURLOPT_ACCEPT_ENCODING.phpt
@@ -6238,6 +6272,7 @@ ext/date/tests/bug81504.phpt
 ext/date/tests/bug81565.phpt
 ext/date/tests/call_function_from_method.phpt
 ext/date/tests/checkdate_basic1.phpt
+ext/date/tests/createFromFormat_offset_over_99_hours.phpt
 ext/date/tests/createFromTimestamp.phpt
 ext/date/tests/date-lenient-create.phpt
 ext/date/tests/date-lenient.phpt
@@ -6509,6 +6544,8 @@ ext/date/tests/timezone_offset_get_error.phpt
 ext/date/tests/timezone_open_basic1.phpt
 ext/date/tests/timezone_open_warning.phpt
 ext/date/tests/timezone_transitions_get_basic1.phpt
+ext/date/tests/timezone_transitions_get_extreme_period.phpt
+ext/date/tests/timezone_transitions_get_near_max.phpt
 ext/date/tests/timezone_version_get.phpt
 ext/date/tests/timezone_version_get_basic1.phpt
 ext/date/tests/timezones-list.phpt
@@ -6696,6 +6733,9 @@ ext/dom/tests/DOMImplementation_createDocument_basic.phpt
 ext/dom/tests/DOMImplementation_hasFeature_basic.phpt
 ext/dom/tests/DOMNamedNodeMap_count.phpt
 ext/dom/tests/DOMNamedNodeMap_edge_case_offset.phpt
+ext/dom/tests/DOMNamedNodeMap_iterator_key_empty.phpt
+ext/dom/tests/DOMNamedNodeMap_iterator_key_empty_dtd.phpt
+ext/dom/tests/DOMNamedNodeMap_iterator_key_exhausted.phpt
 ext/dom/tests/DOMNamedNodeMap_string_references.phpt
 ext/dom/tests/DOMNode_C14NFile_basic.phpt
 ext/dom/tests/DOMNode_C14N_basic.phpt
@@ -6883,6 +6923,7 @@ ext/dom/tests/dom004.phpt
 ext/dom/tests/dom005.phpt
 ext/dom/tests/dom006.phpt
 ext/dom/tests/dom007.phpt
+ext/dom/tests/dom_anon_class_name_in_errors.phpt
 ext/dom/tests/dom_comment_basic.phpt
 ext/dom/tests/dom_comment_variation.phpt
 ext/dom/tests/dom_create_element.phpt
@@ -6902,6 +6943,7 @@ ext/dom/tests/entity_reference_stale_01.phpt
 ext/dom/tests/entity_reference_stale_02.phpt
 ext/dom/tests/entity_reference_stale_03.phpt
 ext/dom/tests/fragments_multiple_nodes_DOMParentNode.phpt
+ext/dom/tests/getElementById_removed_id_attribute.phpt
 ext/dom/tests/getElementsByTagName_liveness_deallocated_document.phpt
 ext/dom/tests/gh10234.phpt
 ext/dom/tests/gh11288.phpt
@@ -6987,6 +7029,7 @@ ext/dom/tests/gh23365.phpt
 ext/dom/tests/gh23729.phpt
 ext/dom/tests/gh23897.phpt
 ext/dom/tests/gh25118.phpt
+ext/dom/tests/gh25305.phpt
 ext/dom/tests/gh8996.phpt
 ext/dom/tests/gh9142.phpt
 ext/dom/tests/import_attribute_namespace.phpt
@@ -7031,6 +7074,7 @@ ext/dom/tests/modern/css_selectors/gh17802.phpt
 ext/dom/tests/modern/css_selectors/gh18877.phpt
 ext/dom/tests/modern/css_selectors/gh20395.phpt
 ext/dom/tests/modern/css_selectors/gh24260.phpt
+ext/dom/tests/modern/css_selectors/gh25501.phpt
 ext/dom/tests/modern/css_selectors/id.phpt
 ext/dom/tests/modern/css_selectors/lexbor274.phpt
 ext/dom/tests/modern/css_selectors/lexbor_contains.phpt
@@ -7256,6 +7300,7 @@ ext/dom/tests/modern/spec/ParentNode_edge_case.phpt
 ext/dom/tests/modern/spec/ParentNode_hierarchy_text_nodes.phpt
 ext/dom/tests/modern/spec/ProcessingInstruction_data_manipulation.phpt
 ext/dom/tests/modern/spec/Text_splitText_edge_case.phpt
+ext/dom/tests/modern/spec/XMLDocument_adoptNode_dtd_declarations.phpt
 ext/dom/tests/modern/spec/XMLDocument_getElementsByTagName.phpt
 ext/dom/tests/modern/spec/XMLDocument_version.phpt
 ext/dom/tests/modern/spec/appendChild_dtd_legacy.phpt
@@ -7281,6 +7326,7 @@ ext/dom/tests/modern/spec/gh11404_1.phpt
 ext/dom/tests/modern/spec/gh11404_2.phpt
 ext/dom/tests/modern/spec/gh23117.phpt
 ext/dom/tests/modern/spec/gh23352.phpt
+ext/dom/tests/modern/spec/gh25998.phpt
 ext/dom/tests/modern/spec/import_entity_reference.phpt
 ext/dom/tests/modern/spec/import_of_lone_attribute.phpt
 ext/dom/tests/modern/spec/import_of_namepace_conflicting_attributes.phpt
@@ -7338,7 +7384,9 @@ ext/dom/tests/modern/xml/Element_insertAdjacentHTML.phpt
 ext/dom/tests/modern/xml/Element_insertAdjacentHTML_errors.phpt
 ext/dom/tests/modern/xml/Element_outerHTML_writing.phpt
 ext/dom/tests/modern/xml/Element_outerHTML_writing_errors.phpt
+ext/dom/tests/modern/xml/GHSA-x8r7-mg3g-74hg.phpt
 ext/dom/tests/modern/xml/Node_removeChild_from_comment.phpt
+ext/dom/tests/modern/xml/Notation_properties.phpt
 ext/dom/tests/modern/xml/XMLDocument_createFromFile_empty_input.phpt
 ext/dom/tests/modern/xml/XMLDocument_createFromFile_override_encoding.phpt
 ext/dom/tests/modern/xml/XMLDocument_createFromString_override_encoding.phpt
@@ -7370,6 +7418,8 @@ ext/dom/tests/modern/xml/gh21544.phpt
 ext/dom/tests/modern/xml/gh21548.phpt
 ext/dom/tests/modern/xml/gh22522.phpt
 ext/dom/tests/modern/xml/gh22570.phpt
+ext/dom/tests/modern/xml/gh25268_declarations.phpt
+ext/dom/tests/modern/xml/gh25434.phpt
 ext/dom/tests/modern/xml/return_dom_node_from_xpath.phpt
 ext/dom/tests/modern/xml/serialize_LIBXML_NOXMLDECL.phpt
 ext/dom/tests/modern/xml/serialize_document_write_failure.phpt
@@ -7389,6 +7439,7 @@ ext/dom/tests/property_write_errors.phpt
 ext/dom/tests/reconcile_reused_namespace.phpt
 ext/dom/tests/reflected_attribute_write_live_child.phpt
 ext/dom/tests/registerNodeClass_abstract_class.phpt
+ext/dom/tests/registerNodeClass_undefined_constant.phpt
 ext/dom/tests/registerPhpFunctionNS.phpt
 ext/dom/tests/registerPhpFunctionNS_errors.phpt
 ext/dom/tests/register_node_class.phpt
@@ -7468,6 +7519,8 @@ ext/fileinfo/tests/gh13344.phpt
 ext/fileinfo/tests/gh17039.phpt
 ext/fileinfo/tests/gh18267.phpt
 ext/fileinfo/tests/gh24289.phpt
+ext/fileinfo/tests/gh25051.phpt
+ext/fileinfo/tests/hwpx_mime.phpt
 ext/fileinfo/tests/mime_content_type_001.phpt
 ext/fileinfo/tests/mime_content_type_002.phpt
 ext/fileinfo/tests/oom_cdf_sector_chain.phpt
@@ -7580,6 +7633,7 @@ ext/filter/tests/filter_default_parse_str.phpt
 ext/filter/tests/filter_input_array_001.phpt
 ext/filter/tests/filter_ipv4_rfc6890.phpt
 ext/filter/tests/filter_null_on_failure.phpt
+ext/filter/tests/filter_recursive_stack_limit.phpt
 ext/filter/tests/filter_sanitize_encoded_0xff.phpt
 ext/filter/tests/filter_throw_on_failure_leak.phpt
 ext/filter/tests/filter_var_array_with_ref.phpt
@@ -7681,6 +7735,7 @@ ext/hash/tests/snefru.phpt
 ext/hash/tests/tiger.phpt
 ext/hash/tests/whirlpool.phpt
 ext/hash/tests/xxh3_convert_secret_to_string.phpt
+ext/hash/tests/xxh3_invalid_options_large_input.phpt
 ext/hash/tests/xxhash_options_without_seed.phpt
 ext/hash/tests/xxhash_secret.phpt
 ext/hash/tests/xxhash_seed.phpt
@@ -7756,6 +7811,7 @@ ext/iconv/tests/iconv_substr.phpt
 ext/iconv/tests/iconv_substr_basic.phpt
 ext/iconv/tests/iconv_substr_error2.phpt
 ext/iconv/tests/iconv_substr_out_of_bounds.phpt
+ext/iconv/tests/mime_encode_line_length_invalid.phpt
 ext/iconv/tests/ob_iconv_handler-charset-length-cve-2007-4840.phpt
 ext/iconv/tests/ob_iconv_handler.phpt
 ext/iconv/tests/oom_iconv.phpt
@@ -8006,6 +8062,7 @@ ext/mbstring/tests/gh21223.phpt
 ext/mbstring/tests/gh22779.phpt
 ext/mbstring/tests/gh23106.phpt
 ext/mbstring/tests/gh23958.phpt
+ext/mbstring/tests/gh25737.phpt
 ext/mbstring/tests/gh7902.phpt
 ext/mbstring/tests/gh8086.phpt
 ext/mbstring/tests/gh8208.phpt
@@ -8022,6 +8079,7 @@ ext/mbstring/tests/ini_encoding2.phpt
 ext/mbstring/tests/ini_language.phpt
 ext/mbstring/tests/ini_mbstring_invalid.phpt
 ext/mbstring/tests/internal_encoding.phpt
+ext/mbstring/tests/jit_returned_input_refcount.phpt
 ext/mbstring/tests/mb_check_encoding.phpt
 ext/mbstring/tests/mb_check_encoding_array.phpt
 ext/mbstring/tests/mb_check_encoding_invalid_encodings.phpt
@@ -8068,6 +8126,7 @@ ext/mbstring/tests/mb_encode_numericentity_errors.phpt
 ext/mbstring/tests/mb_encode_numericentity_large_ints.phpt
 ext/mbstring/tests/mb_encode_numericentity_references.phpt
 ext/mbstring/tests/mb_encoding_aliases.phpt
+ext/mbstring/tests/mb_encoding_recursive_stack_limit.phpt
 ext/mbstring/tests/mb_ereg-compat-01.phpt
 ext/mbstring/tests/mb_ereg-compat-02.phpt
 ext/mbstring/tests/mb_ereg.phpt
@@ -8179,6 +8238,8 @@ ext/mbstring/tests/mb_str_split_ru.phpt
 ext/mbstring/tests/mb_str_split_utf8_utf16.phpt
 ext/mbstring/tests/mb_str_unknown_encoding.phpt
 ext/mbstring/tests/mb_strcut.phpt
+ext/mbstring/tests/mb_strcut_iso2022jp2004_plane_switch.phpt
+ext/mbstring/tests/mb_strcut_iso2022jp2004_trailing_combining.phpt
 ext/mbstring/tests/mb_strcut_missing_boundary_check.phpt
 ext/mbstring/tests/mb_strcut_negative_length.phpt
 ext/mbstring/tests/mb_strimwidth.phpt
@@ -8492,12 +8553,16 @@ ext/opcache/tests/gh21770.phpt
 ext/opcache/tests/gh22071.phpt
 ext/opcache/tests/gh23626.phpt
 ext/opcache/tests/gh24218.phpt
+ext/opcache/tests/gh24319_002.phpt
 ext/opcache/tests/gh24534.phpt
+ext/opcache/tests/gh24701.phpt
 ext/opcache/tests/gh24745.phpt
+ext/opcache/tests/gh25756.phpt
 ext/opcache/tests/gh8063-001.phpt
 ext/opcache/tests/gh8063-002.phpt
 ext/opcache/tests/gh8063-003.phpt
 ext/opcache/tests/gh8133.phpt
+ext/opcache/tests/gh8739.phpt
 ext/opcache/tests/gh8846.phpt
 ext/opcache/tests/gh9259_001.phpt
 ext/opcache/tests/gh9259_002.phpt
@@ -8530,6 +8595,8 @@ ext/opcache/tests/jit/add_012.phpt
 ext/opcache/tests/jit/add_013.phpt
 ext/opcache/tests/jit/add_014.phpt
 ext/opcache/tests/jit/add_015.phpt
+ext/opcache/tests/jit/add_array_element_float_key.phpt
+ext/opcache/tests/jit/add_array_element_null_key.phpt
 ext/opcache/tests/jit/add_array_unpack_packed.phpt
 ext/opcache/tests/jit/and_001.phpt
 ext/opcache/tests/jit/and_002.phpt
@@ -8537,6 +8604,8 @@ ext/opcache/tests/jit/and_003.phpt
 ext/opcache/tests/jit/and_004.phpt
 ext/opcache/tests/jit/array_elem.phpt
 ext/opcache/tests/jit/array_elem_002.phpt
+ext/opcache/tests/jit/array_key_exists_float_key.phpt
+ext/opcache/tests/jit/array_key_exists_null_key.phpt
 ext/opcache/tests/jit/array_map_loop_in_call_region.phpt
 ext/opcache/tests/jit/assign_001.phpt
 ext/opcache/tests/jit/assign_002.phpt
@@ -8610,6 +8679,19 @@ ext/opcache/tests/jit/assign_dim_014.phpt
 ext/opcache/tests/jit/assign_dim_015.phpt
 ext/opcache/tests/jit/assign_dim_016.phpt
 ext/opcache/tests/jit/assign_dim_017.phpt
+ext/opcache/tests/jit/assign_dim_018.phpt
+ext/opcache/tests/jit/assign_dim_019.phpt
+ext/opcache/tests/jit/assign_dim_020.phpt
+ext/opcache/tests/jit/assign_dim_021.phpt
+ext/opcache/tests/jit/assign_dim_022.phpt
+ext/opcache/tests/jit/assign_dim_023.phpt
+ext/opcache/tests/jit/assign_dim_024.phpt
+ext/opcache/tests/jit/assign_dim_025.phpt
+ext/opcache/tests/jit/assign_dim_026.phpt
+ext/opcache/tests/jit/assign_dim_027.phpt
+ext/opcache/tests/jit/assign_dim_028.phpt
+ext/opcache/tests/jit/assign_dim_float_key.phpt
+ext/opcache/tests/jit/assign_dim_null_key.phpt
 ext/opcache/tests/jit/assign_dim_op_001.phpt
 ext/opcache/tests/jit/assign_dim_op_002.phpt
 ext/opcache/tests/jit/assign_dim_op_003.phpt
@@ -8626,6 +8708,14 @@ ext/opcache/tests/jit/assign_dim_packed_string_key_001.phpt
 ext/opcache/tests/jit/assign_dim_packed_string_key_002.phpt
 ext/opcache/tests/jit/assign_dim_packed_string_key_003.phpt
 ext/opcache/tests/jit/assign_dim_undef_exception.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_001.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_002.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_003.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_004.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_005.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_006.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_007.phpt
+ext/opcache/tests/jit/assign_dim_undef_op_data_009.phpt
 ext/opcache/tests/jit/assign_obj_001.phpt
 ext/opcache/tests/jit/assign_obj_002.phpt
 ext/opcache/tests/jit/assign_obj_003.phpt
@@ -8648,6 +8738,7 @@ ext/opcache/tests/jit/assign_op_008.phpt
 ext/opcache/tests/jit/assign_op_009.phpt
 ext/opcache/tests/jit/assign_static_prop_001.phpt
 ext/opcache/tests/jit/assign_static_prop_op_001.phpt
+ext/opcache/tests/jit/assign_typed_ref_reg_001.phpt
 ext/opcache/tests/jit/bind_global_001.phpt
 ext/opcache/tests/jit/bind_static.phpt
 ext/opcache/tests/jit/bind_static_002.phpt
@@ -8675,6 +8766,7 @@ ext/opcache/tests/jit/bug81255.phpt
 ext/opcache/tests/jit/bug81256.phpt
 ext/opcache/tests/jit/bug81409.phpt
 ext/opcache/tests/jit/bug81512.phpt
+ext/opcache/tests/jit/bw_and_or_fold.phpt
 ext/opcache/tests/jit/bw_not_001.phpt
 ext/opcache/tests/jit/bw_not_002.phpt
 ext/opcache/tests/jit/call_chain_exit.phpt
@@ -8702,6 +8794,12 @@ ext/opcache/tests/jit/fe_reset_undef.phpt
 ext/opcache/tests/jit/fetch_dim_func_arg_002.phpt
 ext/opcache/tests/jit/fetch_dim_func_args_001.phpt
 ext/opcache/tests/jit/fetch_dim_is_001.phpt
+ext/opcache/tests/jit/fetch_dim_is_null_key.phpt
+ext/opcache/tests/jit/fetch_dim_is_string_offset_001.phpt
+ext/opcache/tests/jit/fetch_dim_is_string_offset_002.phpt
+ext/opcache/tests/jit/fetch_dim_is_string_offset_003.phpt
+ext/opcache/tests/jit/fetch_dim_is_string_offset_004.phpt
+ext/opcache/tests/jit/fetch_dim_is_undef_offset_frees_string.phpt
 ext/opcache/tests/jit/fetch_dim_r_001.phpt
 ext/opcache/tests/jit/fetch_dim_r_002.phpt
 ext/opcache/tests/jit/fetch_dim_r_003.phpt
@@ -8726,6 +8824,8 @@ ext/opcache/tests/jit/fetch_dim_w_001.phpt
 ext/opcache/tests/jit/fetch_dim_w_002.phpt
 ext/opcache/tests/jit/fetch_dim_w_003.phpt
 ext/opcache/tests/jit/fetch_dim_w_004.phpt
+ext/opcache/tests/jit/fetch_dim_w_float_key.phpt
+ext/opcache/tests/jit/fetch_dim_w_null_key.phpt
 ext/opcache/tests/jit/fetch_list_r_001.phpt
 ext/opcache/tests/jit/fetch_obj_001.phpt
 ext/opcache/tests/jit/fetch_obj_002.phpt
@@ -8864,7 +8964,15 @@ ext/opcache/tests/jit/gh24398_002.phpt
 ext/opcache/tests/jit/gh24436.phpt
 ext/opcache/tests/jit/gh24437.phpt
 ext/opcache/tests/jit/gh24438.phpt
+ext/opcache/tests/jit/gh24622.phpt
 ext/opcache/tests/jit/gh24988.phpt
+ext/opcache/tests/jit/gh25037.phpt
+ext/opcache/tests/jit/gh25164.phpt
+ext/opcache/tests/jit/gh25165.phpt
+ext/opcache/tests/jit/gh25253.phpt
+ext/opcache/tests/jit/gh25269.phpt
+ext/opcache/tests/jit/gh25304.phpt
+ext/opcache/tests/jit/gh25359.phpt
 ext/opcache/tests/jit/gh8030-001.phpt
 ext/opcache/tests/jit/gh8030-002.phpt
 ext/opcache/tests/jit/gh8461-001.phpt
@@ -8915,6 +9023,7 @@ ext/opcache/tests/jit/inc_021.phpt
 ext/opcache/tests/jit/inc_022.phpt
 ext/opcache/tests/jit/inc_023.phpt
 ext/opcache/tests/jit/inc_024.phpt
+ext/opcache/tests/jit/inc_025.phpt
 ext/opcache/tests/jit/inc_obj_001.phpt
 ext/opcache/tests/jit/inc_obj_002.phpt
 ext/opcache/tests/jit/inc_obj_003.phpt
@@ -8922,6 +9031,7 @@ ext/opcache/tests/jit/inc_obj_004.phpt
 ext/opcache/tests/jit/inc_obj_005.phpt
 ext/opcache/tests/jit/inc_obj_006.phpt
 ext/opcache/tests/jit/ini_leading_zero.phpt
+ext/opcache/tests/jit/init_array_float_key.phpt
 ext/opcache/tests/jit/init_fcall_001.phpt
 ext/opcache/tests/jit/init_fcall_002.phpt
 ext/opcache/tests/jit/init_fcall_003.phpt
@@ -8930,6 +9040,8 @@ ext/opcache/tests/jit/init_static_method_call_001.phpt
 ext/opcache/tests/jit/init_static_method_call_002.phpt
 ext/opcache/tests/jit/isset_001.phpt
 ext/opcache/tests/jit/isset_002.phpt
+ext/opcache/tests/jit/isset_isempty_dim_obj_null_key.phpt
+ext/opcache/tests/jit/isset_isempty_dim_obj_resource_key.phpt
 ext/opcache/tests/jit/jmpz_001.phpt
 ext/opcache/tests/jit/jmpz_002.phpt
 ext/opcache/tests/jit/jmpz_ex_001.phpt
@@ -9072,6 +9184,8 @@ ext/opcache/tests/opcache_enable_noop_001.phpt
 ext/opcache/tests/opcache_enable_noop_002.phpt
 ext/opcache/tests/opcache_invalidate_deleted_file.phpt
 ext/opcache/tests/opcache_jit_prof_threshold.phpt
+ext/opcache/tests/opt/add_sub_zero_signed_zero.phpt
+ext/opcache/tests/opt/add_sub_zero_signed_zero_opt.phpt
 ext/opcache/tests/opt/assign_dim_op_result_type.phpt
 ext/opcache/tests/opt/assign_obj_001.phpt
 ext/opcache/tests/opt/assign_obj_op_001.phpt
@@ -9105,6 +9219,18 @@ ext/opcache/tests/opt/dce_014.phpt
 ext/opcache/tests/opt/dce_015.phpt
 ext/opcache/tests/opt/dce_016.phpt
 ext/opcache/tests/opt/dce_017.phpt
+ext/opcache/tests/opt/dce_018.phpt
+ext/opcache/tests/opt/dce_019.phpt
+ext/opcache/tests/opt/dce_020.phpt
+ext/opcache/tests/opt/dce_021.phpt
+ext/opcache/tests/opt/dce_022.phpt
+ext/opcache/tests/opt/dce_023.phpt
+ext/opcache/tests/opt/dce_024.phpt
+ext/opcache/tests/opt/dce_025.phpt
+ext/opcache/tests/opt/dce_026.phpt
+ext/opcache/tests/opt/dce_027.phpt
+ext/opcache/tests/opt/dce_028.phpt
+ext/opcache/tests/opt/dce_029.phpt
 ext/opcache/tests/opt/escape_analysis_array_access.phpt
 ext/opcache/tests/opt/fe_fetch_001.phpt
 ext/opcache/tests/opt/fetch_dim_func_arg_unused_chain.phpt
@@ -9120,6 +9246,7 @@ ext/opcache/tests/opt/gh21972.phpt
 ext/opcache/tests/opt/gh23644.phpt
 ext/opcache/tests/opt/gh24063.phpt
 ext/opcache/tests/opt/gh25061.phpt
+ext/opcache/tests/opt/gh25449.phpt
 ext/opcache/tests/opt/gh8074.phpt
 ext/opcache/tests/opt/gh8140a.phpt
 ext/opcache/tests/opt/gh8140b.phpt
@@ -9200,6 +9327,7 @@ ext/opcache/tests/opt/sccp_038.phpt
 ext/opcache/tests/opt/sccp_039.phpt
 ext/opcache/tests/opt/sccp_040.phpt
 ext/opcache/tests/opt/sccp_041.phpt
+ext/opcache/tests/opt/sccp_array_unpack_partial.phpt
 ext/opcache/tests/opt/sccp_exception.phpt
 ext/opcache/tests/opt/sccp_exception2.phpt
 ext/opcache/tests/opt/sccp_exception3.phpt
@@ -9360,6 +9488,11 @@ ext/openssl/tests/bug80747.phpt
 ext/openssl/tests/bug80770.phpt
 ext/openssl/tests/bug81713.phpt
 ext/openssl/tests/capture_peer_cert_001.phpt
+ext/openssl/tests/close_in_early_data_cb_UAF.phpt
+ext/openssl/tests/close_in_psk_client_cb_UAF.phpt
+ext/openssl/tests/close_in_psk_server_cb_UAF.phpt
+ext/openssl/tests/close_in_session_get_cb_UAF.phpt
+ext/openssl/tests/close_in_session_new_cb_UAF.phpt
 ext/openssl/tests/cve-2013-6420.phpt
 ext/openssl/tests/cve2013_4073.phpt
 ext/openssl/tests/ecc.phpt
@@ -9383,6 +9516,7 @@ ext/openssl/tests/gh21083.phpt
 ext/openssl/tests/gh22081.phpt
 ext/openssl/tests/gh22186.phpt
 ext/openssl/tests/gh24784.phpt
+ext/openssl/tests/gh25172.phpt
 ext/openssl/tests/gh9310.phpt
 ext/openssl/tests/gh9339.phpt
 ext/openssl/tests/memory_leak_x509_store.phpt
@@ -9502,6 +9636,7 @@ ext/openssl/tests/session_resumption_client_basic.phpt
 ext/openssl/tests/session_resumption_get_cb_no_ticket.phpt
 ext/openssl/tests/session_resumption_get_cb_num_tickets_positive.phpt
 ext/openssl/tests/session_resumption_get_cb_num_tickets_zero.phpt
+ext/openssl/tests/session_resumption_get_cb_throws.phpt
 ext/openssl/tests/session_resumption_import_export_session.phpt
 ext/openssl/tests/session_resumption_invalid_callback.phpt
 ext/openssl/tests/session_resumption_invalid_data.phpt
@@ -9511,10 +9646,12 @@ ext/openssl/tests/session_resumption_persistent_reject.phpt
 ext/openssl/tests/session_resumption_remove_cb_closed_listener.phpt
 ext/openssl/tests/session_resumption_require_new_cb.phpt
 ext/openssl/tests/session_resumption_serialize_session.phpt
+ext/openssl/tests/session_resumption_server_alpn_closed_parent.phpt
 ext/openssl/tests/session_resumption_server_external_with_context_id.phpt
 ext/openssl/tests/session_resumption_server_external_with_context_id_tls12.phpt
 ext/openssl/tests/session_resumption_server_external_with_no_verify.phpt
 ext/openssl/tests/session_resumption_server_internal.phpt
+ext/openssl/tests/session_resumption_server_sni.phpt
 ext/openssl/tests/session_unserialize_repeat.phpt
 ext/openssl/tests/sni_server.phpt
 ext/openssl/tests/sni_server_key_cert.phpt
@@ -9683,6 +9820,7 @@ ext/pcre/tests/preg_filter.phpt
 ext/pcre/tests/preg_grep_basic.phpt
 ext/pcre/tests/preg_grep_error1.phpt
 ext/pcre/tests/preg_grep_error_utf8.phpt
+ext/pcre/tests/preg_inline_utf_backslash_c.phpt
 ext/pcre/tests/preg_match_all_basic.phpt
 ext/pcre/tests/preg_match_all_edit_basic.phpt
 ext/pcre/tests/preg_match_all_error1.phpt
@@ -9805,9 +9943,15 @@ ext/pdo_sqlite/tests/gh20095.phpt
 ext/pdo_sqlite/tests/gh20553.phpt
 ext/pdo_sqlite/tests/gh20964.phpt
 ext/pdo_sqlite/tests/gh22122.phpt
+ext/pdo_sqlite/tests/gh23756.phpt
+ext/pdo_sqlite/tests/gh23756_2.phpt
+ext/pdo_sqlite/tests/gh23756_3.phpt
+ext/pdo_sqlite/tests/gh23756_4.phpt
+ext/pdo_sqlite/tests/gh23756_5.phpt
 ext/pdo_sqlite/tests/gh23962.phpt
 ext/pdo_sqlite/tests/gh24990.phpt
 ext/pdo_sqlite/tests/gh25021-udf.phpt
+ext/pdo_sqlite/tests/gh25588.phpt
 ext/pdo_sqlite/tests/gh8626.phpt
 ext/pdo_sqlite/tests/gh9032.phpt
 ext/pdo_sqlite/tests/open_basedir.phpt
@@ -10136,6 +10280,8 @@ ext/phar/tests/fatal_error_webphar.phpt
 ext/phar/tests/fflush_phar_file_report_success.phpt
 ext/phar/tests/fgc_edgecases.phpt
 ext/phar/tests/file_get_contents.phpt
+ext/phar/tests/flush_open_handles.phpt
+ext/phar/tests/flush_open_handles_compressed.phpt
 ext/phar/tests/fopen.phpt
 ext/phar/tests/fopen_edgecases.phpt
 ext/phar/tests/fopen_edgecases2.phpt
@@ -10204,6 +10350,8 @@ ext/phar/tests/gh25090.phpt
 ext/phar/tests/gh25091.phpt
 ext/phar/tests/gh25092.phpt
 ext/phar/tests/gh25093.phpt
+ext/phar/tests/gh25722.phpt
+ext/phar/tests/ghsa-68fq-fh7h-f8gr.phpt
 ext/phar/tests/include_file_extension.phpt
 ext/phar/tests/include_path.phpt
 ext/phar/tests/include_path_advanced.phpt
@@ -10217,6 +10365,7 @@ ext/phar/tests/metadata_write.phpt
 ext/phar/tests/metadata_write_commit.phpt
 ext/phar/tests/mkdir.phpt
 ext/phar/tests/mounteddir.phpt
+ext/phar/tests/offsetunset_open_handle.phpt
 ext/phar/tests/open_for_write_existing.phpt
 ext/phar/tests/open_for_write_existing_b.phpt
 ext/phar/tests/open_for_write_existing_c.phpt
@@ -10299,10 +10448,12 @@ ext/phar/tests/phar_oo_iswriteable.phpt
 ext/phar/tests/phar_oo_nosig.phpt
 ext/phar/tests/phar_oo_uncompressall.phpt
 ext/phar/tests/phar_running.phpt
+ext/phar/tests/phar_set_inode_collision.phpt
 ext/phar/tests/phar_setalias.phpt
 ext/phar/tests/phar_setalias2.phpt
 ext/phar/tests/phar_setdefaultstub.phpt
 ext/phar/tests/phar_setsignaturealgo2.phpt
+ext/phar/tests/phar_setsignaturealgo_openssl_key_copy.phpt
 ext/phar/tests/phar_stub.phpt
 ext/phar/tests/phar_stub_error.phpt
 ext/phar/tests/phar_stub_write.phpt
@@ -10319,6 +10470,7 @@ ext/phar/tests/refcount1.phpt
 ext/phar/tests/rename.phpt
 ext/phar/tests/rename_dir.phpt
 ext/phar/tests/rename_dir_and_mount.phpt
+ext/phar/tests/rename_open_handle.phpt
 ext/phar/tests/rmdir.phpt
 ext/phar/tests/security.phpt
 ext/phar/tests/setsignaturealgo_sensitive_parameter.phpt
@@ -10348,6 +10500,7 @@ ext/phar/tests/tar/delete_in_phar_b.phpt
 ext/phar/tests/tar/delete_in_phar_confirm.phpt
 ext/phar/tests/tar/dir.phpt
 ext/phar/tests/tar/exists_as_phar.phpt
+ext/phar/tests/tar/flush_open_handles.phpt
 ext/phar/tests/tar/frontcontroller1.phar.phpt
 ext/phar/tests/tar/frontcontroller10.phar.phpt
 ext/phar/tests/tar/frontcontroller11.phar.phpt
@@ -10381,6 +10534,7 @@ ext/phar/tests/tar/links3.phpt
 ext/phar/tests/tar/links4.phpt
 ext/phar/tests/tar/links5.phpt
 ext/phar/tests/tar/links6.phpt
+ext/phar/tests/tar/offsetunset_open_handle.phpt
 ext/phar/tests/tar/open_for_write_existing.phpt
 ext/phar/tests/tar/open_for_write_existing_b.phpt
 ext/phar/tests/tar/open_for_write_existing_c.phpt
@@ -10420,6 +10574,7 @@ ext/phar/tests/tar/tar_makegz.phpt
 ext/phar/tests/tar/tar_nohash.phpt
 ext/phar/tests/tar/tar_nostub.phpt
 ext/phar/tests/tar/tar_openssl_hash.phpt
+ext/phar/tests/tar/tar_sig_flags_32bit.phpt
 ext/phar/tests/tar/truncated.phpt
 ext/phar/tests/test_alias_unset.phpt
 ext/phar/tests/test_signaturealgos.phpt
@@ -10451,6 +10606,9 @@ ext/phar/tests/zip/delete_in_phar_b.phpt
 ext/phar/tests/zip/delete_in_phar_confirm.phpt
 ext/phar/tests/zip/dir.phpt
 ext/phar/tests/zip/exists_as_phar.phpt
+ext/phar/tests/zip/flush_mounted_count.phpt
+ext/phar/tests/zip/flush_open_handles.phpt
+ext/phar/tests/zip/flush_open_handles_compressed.phpt
 ext/phar/tests/zip/frontcontroller1.phar.phpt
 ext/phar/tests/zip/frontcontroller10.phar.phpt
 ext/phar/tests/zip/frontcontroller11.phar.phpt
@@ -10480,6 +10638,7 @@ ext/phar/tests/zip/largezip.phpt
 ext/phar/tests/zip/metadata_write_commit.phpt
 ext/phar/tests/zip/notphar.phpt
 ext/phar/tests/zip/odt.phpt
+ext/phar/tests/zip/offsetunset_open_handle.phpt
 ext/phar/tests/zip/open_for_write_existing.phpt
 ext/phar/tests/zip/open_for_write_existing_b.phpt
 ext/phar/tests/zip/open_for_write_existing_c.phpt
@@ -10512,11 +10671,13 @@ ext/phar/tests/zip/zip_extra_underflow.phpt
 ext/phar/tests/zip/zlib.phpt
 ext/posix/tests/001.phpt
 ext/posix/tests/bug75696.phpt
+ext/posix/tests/posix_access_empty_filename.phpt
 ext/posix/tests/posix_ctermid.phpt
 ext/posix/tests/posix_ctermid_basic.phpt
 ext/posix/tests/posix_eaccess.phpt
 ext/posix/tests/posix_errno_basic.phpt
 ext/posix/tests/posix_fpathconf.phpt
+ext/posix/tests/posix_get_last_error_request_scope.phpt
 ext/posix/tests/posix_getcwd.phpt
 ext/posix/tests/posix_getegid_basic.phpt
 ext/posix/tests/posix_geteuid_basic.phpt
@@ -10651,6 +10812,7 @@ ext/readline/tests/readline_completion_function_001.phpt
 ext/readline/tests/readline_info_001.phpt
 ext/readline/tests/readline_info_002.phpt
 ext/readline/tests/readline_info_completion_append_character.phpt
+ext/readline/tests/readline_info_pending_input.phpt
 ext/readline/tests/readline_list_history_001.phpt
 ext/readline/tests/readline_read_history_001.phpt
 ext/readline/tests/readline_read_history_open_basedir_001.phpt
@@ -10771,6 +10933,7 @@ ext/reflection/tests/ReflectionClass_isSubclassOf_basic.phpt
 ext/reflection/tests/ReflectionClass_isSubclassOf_error1.phpt
 ext/reflection/tests/ReflectionClass_isSubclassOf_error2.phpt
 ext/reflection/tests/ReflectionClass_isUserDefined_basic.phpt
+ext/reflection/tests/ReflectionClass_makeLazyGhost_no_trampoline_leak.phpt
 ext/reflection/tests/ReflectionClass_modifiers_001.phpt
 ext/reflection/tests/ReflectionClass_newInstanceArgs_001.phpt
 ext/reflection/tests/ReflectionClass_newInstanceArgs_002.phpt
@@ -10880,6 +11043,7 @@ ext/reflection/tests/ReflectionMethod_createFromMethodName_anonymous_class.phpt
 ext/reflection/tests/ReflectionMethod_defaultArg.phpt
 ext/reflection/tests/ReflectionMethod_double_construct_closure.phpt
 ext/reflection/tests/ReflectionMethod_getClosureThis.phpt
+ext/reflection/tests/ReflectionMethod_getClosure_abstract.phpt
 ext/reflection/tests/ReflectionMethod_getClosure_basic.phpt
 ext/reflection/tests/ReflectionMethod_getClosure_error.phpt
 ext/reflection/tests/ReflectionMethod_getDeclaringClass_basic.phpt
@@ -10971,6 +11135,7 @@ ext/reflection/tests/ReflectionProperty_isFinal.phpt
 ext/reflection/tests/ReflectionProperty_isInitialized.phpt
 ext/reflection/tests/ReflectionProperty_isReadable_dynamic.phpt
 ext/reflection/tests/ReflectionProperty_isReadable_hooks.phpt
+ext/reflection/tests/ReflectionProperty_isReadable_indirect.phpt
 ext/reflection/tests/ReflectionProperty_isReadable_init.phpt
 ext/reflection/tests/ReflectionProperty_isReadable_invalid_scope.phpt
 ext/reflection/tests/ReflectionProperty_isReadable_lazy.phpt
@@ -11175,6 +11340,8 @@ ext/reflection/tests/gh22905/ReflectionProperty_setRawValueWithoutLazyInitializa
 ext/reflection/tests/gh22905/ReflectionProperty_skipLazyInitialization.phpt
 ext/reflection/tests/gh22905/ReflectionZendExtension_construct.phpt
 ext/reflection/tests/gh22905/Reflection_getAttributes.phpt
+ext/reflection/tests/gh25238.phpt
+ext/reflection/tests/gh25266.phpt
 ext/reflection/tests/gh8080.phpt
 ext/reflection/tests/gh8444.phpt
 ext/reflection/tests/gh8982.phpt
@@ -11188,6 +11355,7 @@ ext/reflection/tests/internal_parameter_default_value/ReflectionParameter_isDefa
 ext/reflection/tests/internal_parameter_default_value/ReflectionParameter_toString_Internal.phpt
 ext/reflection/tests/internal_parameter_default_value/check_all.phpt
 ext/reflection/tests/iterable_Reflection.phpt
+ext/reflection/tests/newInstance_nonpublic_ctor_no_dtor.phpt
 ext/reflection/tests/new_in_attributes.phpt
 ext/reflection/tests/new_in_constexpr.phpt
 ext/reflection/tests/oss-fuzz-489355368.phpt
@@ -11248,6 +11416,9 @@ ext/session/tests/023.phpt
 ext/session/tests/026.phpt
 ext/session/tests/027.phpt
 ext/session/tests/029.phpt
+ext/session/tests/GHSA-8mvj-9vcm-2r68-cookie.phpt
+ext/session/tests/GHSA-8mvj-9vcm-2r68-destroy.phpt
+ext/session/tests/GHSA-8mvj-9vcm-2r68.phpt
 ext/session/tests/SID_type_confusion.phpt
 ext/session/tests/bug24592.phpt
 ext/session/tests/bug26862.phpt
@@ -11302,6 +11473,7 @@ ext/session/tests/mod_files/gc_dirdepth2.phpt
 ext/session/tests/mod_files/gc_dirdepth_disabled.phpt
 ext/session/tests/mod_files/gc_dirdepth_multi_subdir_count.phpt
 ext/session/tests/mod_files/gc_dirdepth_selective.phpt
+ext/session/tests/mod_files/gc_dirdepth_symlink.phpt
 ext/session/tests/rfc1867.phpt
 ext/session/tests/rfc1867_cleanup.phpt
 ext/session/tests/rfc1867_disabled.phpt
@@ -11319,6 +11491,7 @@ ext/session/tests/rfc1867_sid_invalid.phpt
 ext/session/tests/rfc1867_sid_only_cookie.phpt
 ext/session/tests/rfc1867_sid_only_cookie_2.phpt
 ext/session/tests/rfc1867_sid_post.phpt
+ext/session/tests/rfc1867_sid_post_use_only_cookies.phpt
 ext/session/tests/session_abort_basic.phpt
 ext/session/tests/session_basic1.phpt
 ext/session/tests/session_basic2.phpt
@@ -11365,7 +11538,6 @@ ext/session/tests/session_encode_variation5.phpt
 ext/session/tests/session_encode_variation6.phpt
 ext/session/tests/session_encode_variation7.phpt
 ext/session/tests/session_encode_variation8.phpt
-ext/session/tests/session_files_repeated_write.phpt
 ext/session/tests/session_gc_basic.phpt
 ext/session/tests/session_gc_probability_ini.phpt
 ext/session/tests/session_get_cookie_params_basic.phpt
@@ -11376,6 +11548,7 @@ ext/session/tests/session_id_error2.phpt
 ext/session/tests/session_id_error3.phpt
 ext/session/tests/session_id_nul_byte.phpt
 ext/session/tests/session_ini_set.phpt
+ext/session/tests/session_ini_set_upload_progress_enabled.phpt
 ext/session/tests/session_module_name_basic.phpt
 ext/session/tests/session_module_name_errors.phpt
 ext/session/tests/session_module_name_variation1.phpt
@@ -11627,6 +11800,7 @@ ext/simplexml/tests/current_error.phpt
 ext/simplexml/tests/feature55218.phpt
 ext/simplexml/tests/foreach_by_reference.phpt
 ext/simplexml/tests/getDocNamespaces_no_internal_declaration.phpt
+ext/simplexml/tests/get_gc_tmp_cycle.phpt
 ext/simplexml/tests/get_prop_address_not_initialized.phpt
 ext/simplexml/tests/gh10200.phpt
 ext/simplexml/tests/gh10983.phpt
@@ -11669,6 +11843,7 @@ ext/simplexml/tests/profile13.phpt
 ext/simplexml/tests/reconstruct_with_retained_child.phpt
 ext/simplexml/tests/simplexml_import_new_dom.phpt
 ext/simplexml/tests/simplexml_import_old_dom.phpt
+ext/simplexml/tests/simplexml_load_class_constants.phpt
 ext/simplexml/tests/simplexml_load_file.phpt
 ext/simplexml/tests/simplexml_uninitialized.phpt
 ext/simplexml/tests/sxe_001.phpt
@@ -11697,6 +11872,7 @@ ext/sodium/tests/crypto_sign.phpt
 ext/sodium/tests/crypto_stream.phpt
 ext/sodium/tests/crypto_stream_xchacha20.phpt
 ext/sodium/tests/exception_trace_without_args.phpt
+ext/sodium/tests/in_place_cached_string_state.phpt
 ext/sodium/tests/inc_add.phpt
 ext/sodium/tests/installed.phpt
 ext/sodium/tests/php_password_hash_argon2i.phpt
@@ -12034,6 +12210,7 @@ ext/spl/tests/SplObjectStorage/SplObjectStorage_removeAllExcept_basic.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_seek.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_setInfo_empty_storage.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_unserialize_bad.phpt
+ext/spl/tests/SplObjectStorage/SplObjectStorage_unserialize_int_property_keys.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_unserialize_invalid_parameter2.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_unserialize_invalid_parameter3.phpt
 ext/spl/tests/SplObjectStorage/SplObjectStorage_unserialize_nested.phpt
@@ -12093,6 +12270,7 @@ ext/spl/tests/autoloading/gh10011.phpt
 ext/spl/tests/autoloading/gh22060.phpt
 ext/spl/tests/autoloading/gh22060_deprecated.phpt
 ext/spl/tests/autoloading/gh22118.phpt
+ext/spl/tests/autoloading/gh22118_internal_fake_closures.phpt
 ext/spl/tests/autoloading/spl_autoload_001.phpt
 ext/spl/tests/autoloading/spl_autoload_002.phpt
 ext/spl/tests/autoloading/spl_autoload_003.phpt
@@ -12494,6 +12672,7 @@ ext/spl/tests/spl_004.phpt
 ext/spl/tests/spl_006.phpt
 ext/spl/tests/spl_007.phpt
 ext/spl/tests/spl_autoload_leading_backslash.phpt
+ext/spl/tests/spl_autoload_static_variable_leak.phpt
 ext/spl/tests/spl_caching_iterator_constructor_flags.phpt
 ext/spl/tests/spl_cachingiterator___toString_basic.phpt
 ext/spl/tests/spl_classes.phpt
@@ -12550,6 +12729,7 @@ ext/sqlite3/tests/gh20699.phpt
 ext/sqlite3/tests/gh20964.phpt
 ext/sqlite3/tests/gh22122.phpt
 ext/sqlite3/tests/gh25021-udf.phpt
+ext/sqlite3/tests/gh25809.phpt
 ext/sqlite3/tests/gh9032.phpt
 ext/sqlite3/tests/gh_sqlite3_escapestring_nul.phpt
 ext/sqlite3/tests/sensitive_parameter.phpt
@@ -13203,6 +13383,8 @@ ext/standard/tests/array/gh23111.phpt
 ext/standard/tests/array/gh23113.phpt
 ext/standard/tests/array/gh23115.phpt
 ext/standard/tests/array/gh23576.phpt
+ext/standard/tests/array/gh25311.phpt
+ext/standard/tests/array/gh25746.phpt
 ext/standard/tests/array/gh9244.phpt
 ext/standard/tests/array/in_array/in_array_variation1_bool.phpt
 ext/standard/tests/array/in_array/in_array_variation1_empty.phpt
@@ -14205,17 +14387,23 @@ ext/standard/tests/filters/gh20370_dynamic_stream_property.phpt
 ext/standard/tests/filters/gh20370_no_stream_property.phpt
 ext/standard/tests/filters/gh20370_private_stream_property.phpt
 ext/standard/tests/filters/gh22360.phpt
+ext/standard/tests/filters/gh25464.phpt
+ext/standard/tests/filters/gh25862.phpt
 ext/standard/tests/filters/ghsa-88hq-2827-7pg6.phpt
 ext/standard/tests/filters/ghsa-r977-prxv-hc43.phpt
 ext/standard/tests/filters/max_filter_chain.phpt
 ext/standard/tests/filters/object_init_failure.phpt
 ext/standard/tests/filters/object_init_failure_2.phpt
 ext/standard/tests/filters/oss_fuzz_385993744.phpt
+ext/standard/tests/filters/pclose_in_filter.phpt
 ext/standard/tests/filters/php_user_filter_01.phpt
 ext/standard/tests/filters/php_user_filter_02.phpt
 ext/standard/tests/filters/php_user_filter_03.phpt
 ext/standard/tests/filters/php_user_filter_04.phpt
 ext/standard/tests/filters/php_user_filter_onCreate_failure.phpt
+ext/standard/tests/filters/proc_close_in_filter.phpt
+ext/standard/tests/filters/proc_release_in_filter.phpt
+ext/standard/tests/filters/proc_release_in_filter_nested_pclose.phpt
 ext/standard/tests/filters/qp_decode_lowercase.phpt
 ext/standard/tests/filters/read.phpt
 ext/standard/tests/filters/stream_filter_register.phpt
@@ -14236,9 +14424,19 @@ ext/standard/tests/filters/stream_filter_remove_compact_read_buffer.phpt
 ext/standard/tests/filters/stream_filter_remove_error.phpt
 ext/standard/tests/filters/stream_multi_filters_close.phpt
 ext/standard/tests/filters/string_filters_seek.phpt
+ext/standard/tests/filters/user_filter_feed_me_across_reads.phpt
+ext/standard/tests/filters/user_filter_feed_me_chained.phpt
+ext/standard/tests/filters/user_filter_feed_me_closing_warning.phpt
+ext/standard/tests/filters/user_filter_feed_me_keeps_input.phpt
+ext/standard/tests/filters/user_filter_feed_me_read_closing.phpt
+ext/standard/tests/filters/user_filter_feed_me_untouched_input.phpt
+ext/standard/tests/filters/user_filter_feed_me_write.phpt
+ext/standard/tests/filters/user_filter_no_consume_leak.phpt
+ext/standard/tests/filters/user_filter_pass_on_leftover_read.phpt
 ext/standard/tests/filters/user_filter_seek_01.phpt
 ext/standard/tests/filters/user_filter_seek_02.phpt
 ext/standard/tests/filters/user_filter_seek_03.phpt
+ext/standard/tests/filters/user_filter_unprocessed_buckets_reentrant.phpt
 ext/standard/tests/filters/user_streams_consumed_bug.phpt
 ext/standard/tests/filters/userfilters.phpt
 ext/standard/tests/forward_static_call_array.phpt
@@ -14374,7 +14572,11 @@ ext/standard/tests/general_functions/gh21018.phpt
 ext/standard/tests/general_functions/gh21058.phpt
 ext/standard/tests/general_functions/gh22118.phpt
 ext/standard/tests/general_functions/gh24605_var_export_stack_guard.phpt
+ext/standard/tests/general_functions/gh24743_1.phpt
+ext/standard/tests/general_functions/gh24743_2.phpt
 ext/standard/tests/general_functions/gh9905.phpt
+ext/standard/tests/general_functions/ghsa-m3cg-vcm6-v2vc.phpt
+ext/standard/tests/general_functions/ghsa-wxf2-5vpc-9r32-utf8.phpt
 ext/standard/tests/general_functions/head.phpt
 ext/standard/tests/general_functions/header_redirection_001.phpt
 ext/standard/tests/general_functions/header_redirection_002.phpt
@@ -14489,6 +14691,7 @@ ext/standard/tests/general_functions/register_shutdown_functions_without_previou
 ext/standard/tests/general_functions/register_shutdown_functions_without_previous_call_frame_03.phpt
 ext/standard/tests/general_functions/register_shutdown_functions_without_previous_call_frame_04.phpt
 ext/standard/tests/general_functions/register_tick_function_error.phpt
+ext/standard/tests/general_functions/set_include_path_jit_refcount.phpt
 ext/standard/tests/general_functions/settype_typed_property.phpt
 ext/standard/tests/general_functions/sleep_error.phpt
 ext/standard/tests/general_functions/sleep_usleep_uint_overflow.phpt
@@ -14549,6 +14752,7 @@ ext/standard/tests/http/gh17976.phpt
 ext/standard/tests/http/ghsa-52jp-hrpf-2jff-001.phpt
 ext/standard/tests/http/ghsa-52jp-hrpf-2jff-002.phpt
 ext/standard/tests/http/ghsa-c5f2-jwm7-mmq2.phpt
+ext/standard/tests/http/ghsa-f6gg-rchx-xw8j.phpt
 ext/standard/tests/http/ghsa-hgf5-96fm-v528-001.phpt
 ext/standard/tests/http/ghsa-hgf5-96fm-v528-002.phpt
 ext/standard/tests/http/ghsa-hgf5-96fm-v528-003.phpt
@@ -14578,6 +14782,7 @@ ext/standard/tests/http/http_build_query/http_build_query_with_null.phpt
 ext/standard/tests/http/http_build_query/http_build_query_with_references.phpt
 ext/standard/tests/http/http_build_query/http_build_query_with_resource.phpt
 ext/standard/tests/http/http_empty_location_redirect.phpt
+ext/standard/tests/http/http_redirect_userinfo_whatwg_decode.phpt
 ext/standard/tests/http/http_response_header_deprecated_dynamic_fetch.phpt
 ext/standard/tests/http/http_response_header_deprecated_multiple_op_arrays.phpt
 ext/standard/tests/http/http_response_header_deprecated_nested_op_arrays.phpt
@@ -14585,6 +14790,7 @@ ext/standard/tests/http/http_response_header_deprecated_parameter.phpt
 ext/standard/tests/http/http_single_char_location_redirect.phpt
 ext/standard/tests/http/request_parse_body/invalid_boundary.phpt
 ext/standard/tests/http/request_parse_body/multipart.phpt
+ext/standard/tests/http/request_parse_body/multipart_after_startup_parse.phpt
 ext/standard/tests/http/request_parse_body/multipart_garbled.phpt
 ext/standard/tests/http/request_parse_body/multipart_max_files.phpt
 ext/standard/tests/http/request_parse_body/multipart_max_input_vars.phpt
@@ -14598,6 +14804,7 @@ ext/standard/tests/http/request_parse_body/multipart_options_max_input_vars.phpt
 ext/standard/tests/http/request_parse_body/multipart_options_max_parts.phpt
 ext/standard/tests/http/request_parse_body/multipart_options_post_max_size.phpt
 ext/standard/tests/http/request_parse_body/multipart_options_upload_max_filesize.phpt
+ext/standard/tests/http/request_parse_body/multipart_twice.phpt
 ext/standard/tests/http/request_parse_body/options_array_references.phpt
 ext/standard/tests/http/request_parse_body/unsupported_content_type.phpt
 ext/standard/tests/http/request_parse_body/urlencoded.phpt
@@ -14640,6 +14847,7 @@ ext/standard/tests/image/iptcembed_reentrant.phpt
 ext/standard/tests/image/oom_getimagesize_cws.phpt
 ext/standard/tests/image/oom_getimagesize_xbm.phpt
 ext/standard/tests/image/oom_getimagesizefromstring_cws.phpt
+ext/standard/tests/image/xbm_out_of_range.phpt
 ext/standard/tests/ini_info/php_ini_loaded_file.phpt
 ext/standard/tests/ini_info/php_ini_scanned_files.phpt
 ext/standard/tests/mail/bug47983.phpt
@@ -14899,6 +15107,7 @@ ext/standard/tests/network/so_reuseaddr.phpt
 ext/standard/tests/network/so_reuseport.phpt
 ext/standard/tests/network/socket_bug74429.phpt
 ext/standard/tests/network/socket_get_status_basic.phpt
+ext/standard/tests/network/stream_socket_client_error.phpt
 ext/standard/tests/network/stream_socket_server_bind_error.phpt
 ext/standard/tests/network/syslog_new_line.phpt
 ext/standard/tests/network/syslog_null_byte.phpt
@@ -14907,6 +15116,7 @@ ext/standard/tests/network/tcp6loop.phpt
 ext/standard/tests/network/udgloop.phpt
 ext/standard/tests/network/udp4loop.phpt
 ext/standard/tests/network/udp6loop.phpt
+ext/standard/tests/network/unix_peername_unnamed.phpt
 ext/standard/tests/network/unixloop.phpt
 ext/standard/tests/password/bug75221.phpt
 ext/standard/tests/password/password_bcrypt_errors.phpt
@@ -15229,6 +15439,9 @@ ext/standard/tests/streams/gh17067.phpt
 ext/standard/tests/streams/gh19570.phpt
 ext/standard/tests/streams/gh19705.phpt
 ext/standard/tests/streams/gh20286.phpt
+ext/standard/tests/streams/gh22063.phpt
+ext/standard/tests/streams/gh22063_seek.phpt
+ext/standard/tests/streams/gh22063_wrapper.phpt
 ext/standard/tests/streams/gh22200.phpt
 ext/standard/tests/streams/gh22617.phpt
 ext/standard/tests/streams/gh22841.phpt
@@ -15236,9 +15449,12 @@ ext/standard/tests/streams/gh23259.phpt
 ext/standard/tests/streams/gh23262.phpt
 ext/standard/tests/streams/gh23264.phpt
 ext/standard/tests/streams/gh24506.phpt
+ext/standard/tests/streams/gh25586.phpt
+ext/standard/tests/streams/gh25860.phpt
 ext/standard/tests/streams/gh8409.phpt
 ext/standard/tests/streams/gh8472.phpt
 ext/standard/tests/streams/ghsa-3cr5-j632-f35r.phpt
+ext/standard/tests/streams/ghsa-f6gg-rchx-xw8j.phpt
 ext/standard/tests/streams/glob-wrapper.phpt
 ext/standard/tests/streams/non_finite_values.phpt
 ext/standard/tests/streams/nonblocking_stdin.phpt
@@ -15253,6 +15469,7 @@ ext/standard/tests/streams/proc_open_bug69900.phpt
 ext/standard/tests/streams/set_file_buffer.phpt
 ext/standard/tests/streams/stream_cast_loses_data.phpt
 ext/standard/tests/streams/stream_context_create_error.phpt
+ext/standard/tests/streams/stream_context_create_params_reference.phpt
 ext/standard/tests/streams/stream_context_get_params_001.phpt
 ext/standard/tests/streams/stream_context_set_option_basic.phpt
 ext/standard/tests/streams/stream_context_set_option_error.phpt
@@ -15551,6 +15768,7 @@ ext/standard/tests/strings/get_html_translation_table_basic7.phpt
 ext/standard/tests/strings/get_html_translation_table_basic8.phpt
 ext/standard/tests/strings/get_html_translation_table_basic9.phpt
 ext/standard/tests/strings/get_meta_tags.phpt
+ext/standard/tests/strings/get_meta_tags_open_tag_leak.phpt
 ext/standard/tests/strings/gh10187.phpt
 ext/standard/tests/strings/gh10940.phpt
 ext/standard/tests/strings/gh11982.phpt
@@ -15564,6 +15782,7 @@ ext/standard/tests/strings/gh20906_1.phpt
 ext/standard/tests/strings/gh20906_2.phpt
 ext/standard/tests/strings/gh20906_3.phpt
 ext/standard/tests/strings/gh23204.phpt
+ext/standard/tests/strings/gh25284.phpt
 ext/standard/tests/strings/hebrev_basic.phpt
 ext/standard/tests/strings/hex2bin_basic.phpt
 ext/standard/tests/strings/hex2bin_error.phpt
@@ -15765,6 +15984,7 @@ ext/standard/tests/strings/str_increment_basic.phpt
 ext/standard/tests/strings/str_increment_errors.phpt
 ext/standard/tests/strings/str_increment_polyfill.phpt
 ext/standard/tests/strings/str_ireplace.phpt
+ext/standard/tests/strings/str_ireplace_oom.phpt
 ext/standard/tests/strings/str_pad.phpt
 ext/standard/tests/strings/str_pad_variation1.phpt
 ext/standard/tests/strings/str_pad_variation2.phpt
@@ -16063,6 +16283,7 @@ ext/standard/tests/url/parse_url_basic_010.phpt
 ext/standard/tests/url/parse_url_basic_011.phpt
 ext/standard/tests/url/parse_url_error_002.phpt
 ext/standard/tests/url/parse_url_relative_scheme.phpt
+ext/standard/tests/versioning/gh25474.phpt
 ext/standard/tests/versioning/php_sapi_name.phpt
 ext/standard/tests/versioning/php_sapi_name_variation001.phpt
 ext/standard/tests/versioning/phpversion.phpt
@@ -16775,6 +16996,7 @@ ext/xml/tests/xml010.phpt
 ext/xml/tests/xml011.phpt
 ext/xml/tests/xml_closures_001.phpt
 ext/xml/tests/xml_error_string_basic_libxml.phpt
+ext/xml/tests/xml_error_string_libxml_codes.phpt
 ext/xml/tests/xml_parse_into_struct_variation.phpt
 ext/xml/tests/xml_parser_free_deprecated.phpt
 ext/xml/tests/xml_parser_get_option_variation3.phpt
@@ -16783,6 +17005,7 @@ ext/xml/tests/xml_parser_set_option_basic.phpt
 ext/xml/tests/xml_parser_set_option_errors.phpt
 ext/xml/tests/xml_parser_set_option_nonexistent_option.phpt
 ext/xml/tests/xml_set_element_handler_errors.phpt
+ext/xml/tests/xml_set_element_handler_invalid_argument_number.phpt
 ext/xml/tests/xml_set_handler_reentrancy.phpt
 ext/xml/tests/xml_set_notation_decl_handler_basic.phpt
 ext/xml/tests/xml_set_object_multiple_times.phpt
@@ -16851,6 +17074,7 @@ ext/xmlreader/tests/var_dump.phpt
 ext/xmlreader/tests/virtual_properties.phpt
 ext/xmlreader/tests/virtual_properties2.phpt
 ext/xmlreader/tests/virtual_properties3.phpt
+ext/xmlreader/tests/xmlreader_anon_class_name_in_errors.phpt
 ext/xmlwriter/tests/001.phpt
 ext/xmlwriter/tests/002.phpt
 ext/xmlwriter/tests/003.phpt
@@ -16885,6 +17109,7 @@ ext/xmlwriter/tests/bug71536.phpt
 ext/xmlwriter/tests/bug79029.phpt
 ext/xmlwriter/tests/bug79344.phpt
 ext/xmlwriter/tests/gh21682.phpt
+ext/xmlwriter/tests/xmlwriter_invalid_name_arg_num.phpt
 ext/xmlwriter/tests/xmlwriter_open_uri_error_001.phpt
 ext/xmlwriter/tests/xmlwriter_open_uri_error_003.phpt
 ext/xmlwriter/tests/xmlwriter_open_uri_error_004.phpt
@@ -16927,6 +17152,7 @@ ext/zlib/tests/bug75299.phpt
 ext/zlib/tests/bug_34821.phpt
 ext/zlib/tests/bug_40189.phpt
 ext/zlib/tests/bug_52944.phpt
+ext/zlib/tests/compress_zlib_gzdopen_fd_leak.phpt
 ext/zlib/tests/compress_zlib_wrapper.phpt
 ext/zlib/tests/deflate_add_basic.phpt
 ext/zlib/tests/deflate_add_buffer_full.phpt
@@ -17004,6 +17230,7 @@ ext/zlib/tests/gzuncompress_error1.phpt
 ext/zlib/tests/gzwrite_basic.phpt
 ext/zlib/tests/gzwrite_error2.phpt
 ext/zlib/tests/gzwrite_variation1.phpt
+ext/zlib/tests/gzwrite_write_error.phpt
 ext/zlib/tests/inflate_add_error.phpt
 ext/zlib/tests/inflate_add_no_dict.phpt
 ext/zlib/tests/inflate_get_read_len.phpt
@@ -17087,6 +17314,8 @@ sapi/cgi/tests/bug78323.phpt
 sapi/cgi/tests/bug80849-cgi.phpt
 sapi/cgi/tests/bug81518a.phpt
 sapi/cgi/tests/bug81518b.phpt
+sapi/cgi/tests/ghsa-5j3f-64r7-f564.phpt
+sapi/cgi/tests/stream_error_default_context.phpt
 sapi/cli/tests/001.phpt
 sapi/cli/tests/002-unix.phpt
 sapi/cli/tests/002.phpt
@@ -17150,8 +17379,10 @@ sapi/cli/tests/bug77561.phpt
 sapi/cli/tests/bug78323.phpt
 sapi/cli/tests/bug81305.phpt
 sapi/cli/tests/cli_get_process_title_basic.phpt
+sapi/cli/tests/cli_server_fragmented_path.phpt
 sapi/cli/tests/cli_server_persistent_string001.phpt
 sapi/cli/tests/cli_server_persistent_string002.phpt
+sapi/cli/tests/cli_server_pipelined_requests.phpt
 sapi/cli/tests/cli_set_process_title_basic.phpt
 sapi/cli/tests/emptyheader.phpt
 sapi/cli/tests/gh12363.phpt
@@ -17168,6 +17399,8 @@ sapi/cli/tests/gh8827-002.phpt
 sapi/cli/tests/gh8827-003.phpt
 sapi/cli/tests/gh9670.phpt
 sapi/cli/tests/ghsa-4w77-75f9-2c8w.phpt
+sapi/cli/tests/ini_search_path_sapi_unresolvable.phpt
+sapi/cli/tests/ini_search_path_unresolvable.phpt
 sapi/cli/tests/oom_request_parsing_next_request.phpt
 sapi/cli/tests/oom_shutdown_function_next_request.phpt
 sapi/cli/tests/php_cli_server_001.phpt
@@ -17196,6 +17429,8 @@ sapi/cli/tests/php_cli_server_expect_100_continue_curl.phpt
 sapi/cli/tests/php_cli_server_expect_100_continue_socket.phpt
 sapi/cli/tests/php_cli_server_ipv6_error_message.phpt
 sapi/cli/tests/php_cli_server_query_method.phpt
+sapi/phpdbg/tests/GHSA-8mjj-2r7p-4hg2-001.phpt
+sapi/phpdbg/tests/GHSA-8mjj-2r7p-4hg2-002.phpt
 sapi/phpdbg/tests/basic_run.phpt
 sapi/phpdbg/tests/breakpoints_001.phpt
 sapi/phpdbg/tests/breakpoints_002.phpt
@@ -17302,6 +17537,8 @@ tests/basic/029.phpt
 tests/basic/030.phpt
 tests/basic/031.phpt
 tests/basic/032.phpt
+tests/basic/GHSA-626f-5vcj-8h2p.phpt
+tests/basic/GHSA-626f-5vcj-8h2p_hard_memory_limit.phpt
 tests/basic/GHSA-9pqp-7h25-4f32.phpt
 tests/basic/GHSA-f883-x959-3vr9_001.phpt
 tests/basic/GHSA-f883-x959-3vr9_002.phpt
@@ -17341,6 +17578,7 @@ tests/basic/enable_post_data_reading_05.phpt
 tests/basic/enable_post_data_reading_06.phpt
 tests/basic/enable_post_data_reading_07.phpt
 tests/basic/encoding.phpt
+tests/basic/errorlog_nul_byte.phpt
 tests/basic/errorlog_permission.phpt
 tests/basic/gh15905.phpt
 tests/basic/gh16998.phpt
@@ -17361,6 +17599,7 @@ tests/basic/header_register_callback.phpt
 tests/basic/header_register_callback_after_output.phpt
 tests/basic/header_register_callback_trampoline.phpt
 tests/basic/header_register_callback_trampoline_after_headers_sent.phpt
+tests/basic/html_errors_nul_byte.phpt
 tests/basic/ini_directive_deprecated_report_memleaks.phpt
 tests/basic/ini_parse_quantity_basic.phpt
 tests/basic/ini_parse_quantity_warnings.phpt
@@ -17396,6 +17635,7 @@ tests/basic/rfc1867_missing_boundary_2.phpt
 tests/basic/rfc1867_multiple_webkitdirectory.phpt
 tests/basic/rfc1867_post_max_filesize.phpt
 tests/basic/rfc1867_post_max_size.phpt
+tests/basic/xmlrpc_errors_nul_byte.phpt
 tests/classes/__call_001.phpt
 tests/classes/__call_002.phpt
 tests/classes/__call_003.phpt

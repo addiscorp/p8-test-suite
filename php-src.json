@@ -1,6 +1,6 @@
 {
-  "tag": "php-8.6.0RC5",
-  "commit": "a1132636c27eb3444969664f3897639eb37558a6",
-  "archive": "https://github.com/php/php-src/archive/refs/tags/php-8.6.0RC5.tar.gz",
-  "sha256": "d4e919ca109a2e1c609cb9a4fda05785ff44b4660cfe78f11720f807ef3eaed4"
+  "tag": "php-8.6.1",
+  "commit": "0d720c4cbf659b2b50c996c7d0557752ff376815",
+  "archive": "https://github.com/php/php-src/archive/refs/tags/php-8.6.1.tar.gz",
+  "sha256": "ac565750a4ad715a6358e1f5b349c3287a257a192814f6d28070a00883351229"
 }
